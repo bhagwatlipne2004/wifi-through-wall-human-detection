@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "through-wall-human-detection",
+  "private_key_id": "dcd8b803732adf2f6985fcfb214f37c06ffa7058",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC/JJMVvi2O/H/h\noniGsZ0CpQBBZ5SlkjhCzABJ45d/wn/yYN1vlPJW5w8horV+lpZ0ReVziOiyHZ2w\nk3akyjj6oJeIMl6CYgoLmPi/rdyGlgvzy1RIhobtt2GLgpHG11KXyC1bPYOfx55M\nhhZxuh8KFLODD3eQpp/9Uj3Ow7+OXfH3zRE5USWXj0wifZmHaXzDpaojZzhZv8wF\ni0nKEacH63GACbFVWH9Fipt+w7y4cA8JR8AltWKUxzpRDrdkMmCW8qC/ACmpsfOg\nJeSTZCsANfBGhZ74dO2hRNgGpwme6xuniPXt/fDwmFBo7gyBBIXWhdM1fd+ud7Mx\n/aLZaN9rAgMBAAECggEAW514Mk+5HnPAB7IL+uNe0kmr2a1//ewbs0h8Su4fS0k6\ncj4jZLwLe8O76O9H9qjO7GQkGkBg6B5x2pSTpWCX9ujKOKmLywqarfxgHd+Dd66r\ng+rNNwXj3kSrKGco4BmMqNt1gen2ELtpEFyknVYMUpShhgv/zwFOZejpXxVL1zwz\nxiaDmF4xYfy8p38YfPETezqA1JKkrj4ZwbH8RFXFxFMtP+Sn3nPrN0gR6+51dekn\nmn191p7pClZpq8Una1W6KXMHg9XyipERaoFVoqnRQL5N4vTC0gvItNL6Vfo+iKdR\ntYXEAhnDLryEc98I+JyW35UZXWHy6R2l/8mMM7GmwQKBgQDpaMJyxkK3+gs3nSP4\n4lWlqSI9FH5vjtGQwTUg/u9tu0fYqA6tvBawcVKqV9V78qHBcDX16W2jy40QlbVi\nkxUFdPKDdHbmrOBOy8wAW8a0ndLwpVyw2ah3NHDV8mXqVoMBmtJdEgsWzyBbdJH3\nYj8lbKNjC+wH23i3EQ6q+f7OOQKBgQDRpJIeaN7zI60ZzM8lpgKXiHQi9925GviZ\nFqreQNUDIqTSrpBzKOPYD56m04oQnvWKPCdFIf/VqQ5ymvzawx7PjPK1V5ixuOLC\nLA16bvkASjOtC8UIRkE+DnTkHONtsUM2iMoULqulN+6Gqz6KesCvwhkAS4LHqafr\njoCe5mAawwKBgHPrV0bxOAlu4UtJe6gLoEWZ7isvlmuJHoMpsV0lv3tb2566ODAI\njawrW8bFwHzCT5tmQyZSO+VxHinycBb4vSPspNSsbrC5gt0fUb2L1u+0wiJJvfMG\n5iftn2xh6kOrm3yci4U1hNRbIdLJ3gRigsHvZmW2cg6k7RreGc7IQcfhAoGBAKk3\nQCZBmewBmQBhO7b019S+dJehIJv/9DeFf2gkRovgU9AmzTvW/onwmauoxiGCXUk2\nIrB/sAQjECFbjst5gY4gA+xyBzM0u/vlGQABQQWF305HWMPECXdwrdNOqhhpY4pK\nQWqm/S9ABU04PiQCzzNO5WVCjg5hl8Pf41vfMiWHAoGBAKaMnh3v6ru0RMF6mB7e\nnXp/eq9+YLdHaiwXFcUBmhxy/Jh4L2dI7WutkN+w8mixpAYTdiNNCAMOR3ieqatG\nu5V6BBJYMdJ3hTUy+DmQ7uH2FnXEoFKjl9JPcKAgQkx3nZrfUyCcuLwYHLCo4aQi\nqXfE5bG65iHFAdSJziU49423\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@through-wall-human-detection.iam.gserviceaccount.com",
+  "client_id": "105012815892502837399",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40through-wall-human-detection.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

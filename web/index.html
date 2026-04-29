@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Through-Wall Detection Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Wi-Fi Through-Wall Human Detection</h1>
+    <p>Real-Time Monitoring Dashboard</p>
+</header>
+
+<main>
+    <!-- Status Card -->
+    <div class="card">
+        <h2>Current Status</h2>
+        <p id="status" class="waiting">Waiting for data...</p>
+        <p id="time">--</p>
+    </div>
+
+    <!-- Motion Counter -->
+    <div class="card">
+        <h2>Total Motion Events</h2>
+        <p id="motionCount" class="counter">0</p>
+    </div>
+
+    <!-- History Table -->
+    <div class="table-card">
+        <h2>Detection History</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Status</th>
+                    <th>Confidence</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+            <tbody id="historyTable">
+            </tbody>
+        </table>
+    </div>
+</main>
+
+<footer>
+    <p>ENTC BE Project | Raspberry Pi + Wi-Fi + Deep Learning</p>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+
+<script src="js/firebase.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
